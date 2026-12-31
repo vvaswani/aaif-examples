@@ -31,6 +31,7 @@ INVOICES = {
         "plan": "Pro",
         "date": "2026-11-01",
         "status": "paid",
+        "subscription_status": "active",
     },
     "INV-1002": {
         "customer": "acme",
@@ -38,6 +39,7 @@ INVOICES = {
         "plan": "Pro",
         "date": "2026-11-01",
         "status": "paid",
+        "subscription_status": "active",
     },
     "INV-0950": {
         "customer": "acme",

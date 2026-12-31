@@ -13,17 +13,15 @@ from google.adk.a2a.utils.agent_to_a2a import to_a2a
 from mock_data import CATALOG
 
 load_dotenv()
-logging.basicConfig(level=logging.WARNING)
+#logging.basicConfig(level=logging.WARNING)
 
 HOST = "127.0.0.1"
 PORT = int(os.getenv("PORT", "9001"))
 
-# OpenRouter configuration
 api_key = os.getenv("OPENROUTER_API_KEY")
 if not api_key:
     raise RuntimeError("OPENROUTER_API_KEY is not set.")
 
-# LiteLLM uses the openrouter/ prefix to select OpenRouter.
 model_id = os.getenv("SPECIALIST_MODEL")
 if not model_id:
     raise RuntimeError("SPECIALIST_MODEL is not set.")
